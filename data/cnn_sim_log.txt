@@ -1,0 +1,134 @@
+﻿
+
+# 10.5b
+
+# vsim -c -quiet tb_cnn -do "run -all; quit -f" 
+# Start time: 16:46:28 on Nov 25,2026
+# run -all
+# === CNN inference on the 4x4 systolic array: 100 images ===
+# img   0  label=0  pred=0  OK    (python int8 model: 0)
+#   cycles per layer: conv1=5408 conv2=4836 dense1=8224 dense2=405
+# img   1  label=0  pred=0  OK    (python int8 model: 0)
+# img   2  label=0  pred=0  OK    (python int8 model: 0)
+# img   3  label=0  pred=0  OK    (python int8 model: 0)
+# img   4  label=0  pred=0  OK    (python int8 model: 0)
+# img   5  label=0  pred=0  OK    (python int8 model: 0)
+# img   6  label=0  pred=0  OK    (python int8 model: 0)
+# img   7  label=0  pred=0  OK    (python int8 model: 0)
+# img   8  label=0  pred=0  OK    (python int8 model: 0)
+# img   9  label=0  pred=0  OK    (python int8 model: 0)
+# img  10  label=1  pred=1  OK    (python int8 model: 1)
+# img  11  label=1  pred=1  OK    (python int8 model: 1)
+# img  12  label=1  pred=1  OK    (python int8 model: 1)
+# img  13  label=1  pred=1  OK    (python int8 model: 1)
+# img  14  label=1  pred=1  OK    (python int8 model: 1)
+# img  15  label=1  pred=1  OK    (python int8 model: 1)
+# img  16  label=1  pred=1  OK    (python int8 model: 1)
+# img  17  label=1  pred=1  OK    (python int8 model: 1)
+# img  18  label=1  pred=1  OK    (python int8 model: 1)
+# img  19  label=1  pred=1  OK    (python int8 model: 1)
+# img  20  label=2  pred=2  OK    (python int8 model: 2)
+# img  21  label=2  pred=2  OK    (python int8 model: 2)
+# img  22  label=2  pred=2  OK    (python int8 model: 2)
+# img  23  label=2  pred=2  OK    (python int8 model: 2)
+# img  24  label=2  pred=2  OK    (python int8 model: 2)
+# img  25  label=2  pred=2  OK    (python int8 model: 2)
+# img  26  label=2  pred=2  OK    (python int8 model: 2)
+# img  27  label=2  pred=2  OK    (python int8 model: 2)
+# img  28  label=2  pred=2  OK    (python int8 model: 2)
+# img  29  label=2  pred=2  OK    (python int8 model: 2)
+# img  30  label=3  pred=3  OK    (python int8 model: 3)
+# img  31  label=3  pred=3  OK    (python int8 model: 3)
+# img  32  label=3  pred=3  OK    (python int8 model: 3)
+# img  33  label=3  pred=3  OK    (python int8 model: 3)
+# img  34  label=3  pred=3  OK    (python int8 model: 3)
+# img  35  label=3  pred=3  OK    (python int8 model: 3)
+# img  36  label=3  pred=3  OK    (python int8 model: 3)
+# img  37  label=3  pred=3  OK    (python int8 model: 3)
+# img  38  label=3  pred=3  OK    (python int8 model: 3)
+# img  39  label=3  pred=3  OK    (python int8 model: 3)
+# img  40  label=4  pred=4  OK    (python int8 model: 4)
+# img  41  label=4  pred=4  OK    (python int8 model: 4)
+# img  42  label=4  pred=4  OK    (python int8 model: 4)
+# img  43  label=4  pred=4  OK    (python int8 model: 4)
+# img  44  label=4  pred=4  OK    (python int8 model: 4)
+# img  45  label=4  pred=4  OK    (python int8 model: 4)
+# img  46  label=4  pred=4  OK    (python int8 model: 4)
+# img  47  label=4  pred=4  OK    (python int8 model: 4)
+# img  48  label=4  pred=4  OK    (python int8 model: 4)
+# img  49  label=4  pred=4  OK    (python int8 model: 4)
+# img  50  label=5  pred=5  OK    (python int8 model: 5)
+# img  51  label=5  pred=5  OK    (python int8 model: 5)
+# img  52  label=5  pred=5  OK    (python int8 model: 5)
+# img  53  label=5  pred=5  OK    (python int8 model: 5)
+# img  54  label=5  pred=5  OK    (python int8 model: 5)
+# img  55  label=5  pred=5  OK    (python int8 model: 5)
+# img  56  label=5  pred=5  OK    (python int8 model: 5)
+# img  57  label=5  pred=5  OK    (python int8 model: 5)
+# img  58  label=5  pred=5  OK    (python int8 model: 5)
+# img  59  label=5  pred=5  OK    (python int8 model: 5)
+# img  60  label=6  pred=6  OK    (python int8 model: 6)
+# img  61  label=6  pred=6  OK    (python int8 model: 6)
+# img  62  label=6  pred=6  OK    (python int8 model: 6)
+# img  63  label=6  pred=6  OK    (python int8 model: 6)
+# img  64  label=6  pred=6  OK    (python int8 model: 6)
+# img  65  label=6  pred=6  OK    (python int8 model: 6)
+# img  66  label=6  pred=6  OK    (python int8 model: 6)
+# img  67  label=6  pred=6  OK    (python int8 model: 6)
+# img  68  label=6  pred=6  OK    (python int8 model: 6)
+# img  69  label=6  pred=6  OK    (python int8 model: 6)
+# img  70  label=7  pred=7  OK    (python int8 model: 7)
+# img  71  label=7  pred=7  OK    (python int8 model: 7)
+# img  72  label=7  pred=7  OK    (python int8 model: 7)
+# img  73  label=7  pred=7  OK    (python int8 model: 7)
+# img  74  label=7  pred=7  OK    (python int8 model: 7)
+# img  75  label=7  pred=7  OK    (python int8 model: 7)
+# img  76  label=7  pred=7  OK    (python int8 model: 7)
+# img  77  label=7  pred=7  OK    (python int8 model: 7)
+# img  78  label=7  pred=7  OK    (python int8 model: 7)
+# img  79  label=7  pred=7  OK    (python int8 model: 7)
+# img  80  label=8  pred=8  OK    (python int8 model: 8)
+# img  81  label=8  pred=8  OK    (python int8 model: 8)
+# img  82  label=8  pred=8  OK    (python int8 model: 8)
+# img  83  label=8  pred=8  OK    (python int8 model: 8)
+# img  84  label=8  pred=8  OK    (python int8 model: 8)
+# img  85  label=8  pred=8  OK    (python int8 model: 8)
+# img  86  label=8  pred=8  OK    (python int8 model: 8)
+# img  87  label=8  pred=8  OK    (python int8 model: 8)
+# img  88  label=8  pred=8  OK    (python int8 model: 8)
+# img  89  label=8  pred=8  OK    (python int8 model: 8)
+# img  90  label=9  pred=9  OK    (python int8 model: 9)
+# img  91  label=9  pred=9  OK    (python int8 model: 9)
+# img  92  label=9  pred=9  OK    (python int8 model: 9)
+# img  93  label=9  pred=9  OK    (python int8 model: 9)
+# img  94  label=9  pred=9  OK    (python int8 model: 9)
+# img  95  label=9  pred=9  OK    (python int8 model: 9)
+# img  96  label=9  pred=9  OK    (python int8 model: 9)
+# img  97  label=9  pred=9  OK    (python int8 model: 9)
+# img  98  label=9  pred=9  OK    (python int8 model: 9)
+# img  99  label=9  pred=9  OK    (python int8 model: 9)
+# ------------------------------------------------------------
+# Per-class accuracy:
+#   digit 0 : 10 / 10
+#   digit 1 : 10 / 10
+#   digit 2 : 10 / 10
+#   digit 3 : 10 / 10
+#   digit 4 : 10 / 10
+#   digit 5 : 10 / 10
+#   digit 6 : 10 / 10
+#   digit 7 : 10 / 10
+#   digit 8 : 10 / 10
+#   digit 9 : 10 / 10
+# Systolic tiles executed   : 46600   tile mismatches vs reference: 0
+# Total clock cycles        : 1887302  (18873 per image)
+# Agreement with python int8 model : 100 / 100
+# FINAL TEST ACCURACY (systolic array simulation): 100 / 100 = 100 %
+# ** Note: $stop    : ../tb/tb_cnn.v(267)
+#    Time: 18873020 ns  Iteration: 1  Instance: /tb_cnn
+# Break in Module tb_cnn at ../tb/tb_cnn.v line 267
+# Stopped at ../tb/tb_cnn.v line 267
+#  quit -f
+# End time: 16:47:23 on Nov 25,2026, Elapsed time: 0:00:55
+# Errors: 0, Warnings: 0
+
+

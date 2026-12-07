@@ -1,0 +1,35 @@
+# Quartus build cache
+quartus/db/
+quartus/incremental_db/
+*.qws
+*.flock
+
+# ModelSim working files
+work/
+sim/work/
+transcript
+*.wlf
+*.vstf
+modelsim.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets / local
+.env
+*.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ML run dirs / large checkpoints (data/cnn_mnist.keras is intentionally tracked)
+wandb/
+checkpoints/
+*.pt
+*.safetensors

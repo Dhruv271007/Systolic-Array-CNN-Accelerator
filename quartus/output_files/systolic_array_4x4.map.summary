@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Wed Nov 25 17:01:21 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : systolic_array_4x4
+Top-level Entity Name : systolic_array_4x4
+Family : Cyclone IV E
+Total logic elements : 768
+    Total combinational functions : 768
+    Dedicated logic registers : 768
+Total registers : 768
+Total pins : 2
+Total virtual pins : 640
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 16
+Total PLLs : 0
